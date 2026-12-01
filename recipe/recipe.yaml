@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: quacc
-  version: "1.11.0"
+  version: "1.12.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/quacc-${{ version }}.tar.gz
-  sha256: af159780251d8042ab1cb5b480863decccc0fbb80e357d45dd972a4cfe7c3433
+  sha256: 72a3eebecca63f78c9ba6af4a6fa3f0fc0dd156ee6021e9cc2d5531ee0ef3d4d
 
 build:
   number: 0
